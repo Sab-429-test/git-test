@@ -14,3 +14,11 @@ button {
     font: optional;
     gap: calc();
 }
+.chutiya {
+    color: #000;
+    padding: auto;
+    display: block;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+}
